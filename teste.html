@@ -1,0 +1,1127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Novo Amanhecer - Centro de Recuperação | Tratamento para Dependentes Químicos</title>
+    <meta name="description" content="Centro de recuperação especializado no tratamento humanizado de dependência química e alcoolismo. Ambiente seguro com equipe multidisciplinar 24h.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        /* RESET E CONFIGURAÇÕES BASE (MOBILE-FIRST) */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+        
+        :root {
+            --azul-principal: #2a5c8b;
+            --azul-escuro: #1d3f63;
+            --azul-claro: #e8f1f8;
+            --verde-esperanca: #4a9d7c;
+            --verde-claro: #edf7f2;
+            --laranja-acolhimento: #e67e22;
+            --laranja-claro: #fdf2e9;
+            --cinza-claro: #f8f9fa;
+            --cinza-texto: #555;
+            --cinza-escuro: #333;
+            --branco: #ffffff;
+            --sombra: rgba(0, 0, 0, 0.08);
+        }
+        
+        html {
+            font-size: 16px;
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: 'Open Sans', sans-serif;
+            line-height: 1.6;
+            color: var(--cinza-texto);
+            background-color: var(--branco);
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        /* TIPOGRAFIA RESPONSIVA */
+        h1, h2, h3, h4, h5 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            color: var(--azul-escuro);
+            margin-bottom: 1rem;
+            line-height: 1.3;
+            text-align: center;
+        }
+        
+        h1 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+        
+        h2 {
+            font-size: 1.6rem;
+            position: relative;
+            padding-bottom: 0.8rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        h2:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 3px;
+            background-color: var(--verde-esperanca);
+        }
+        
+        h3 {
+            font-size: 1.3rem;
+        }
+        
+        h4 {
+            font-size: 1.1rem;
+        }
+        
+        p {
+            margin-bottom: 1.2rem;
+            text-align: center;
+        }
+        
+        .container {
+            width: 100%;
+            padding: 0 1.2rem;
+            margin: 0 auto;
+        }
+        
+        section {
+            padding: 3rem 0;
+            width: 100%;
+        }
+        
+        .text-left {
+            text-align: left;
+        }
+        
+        .text-center {
+            text-align: center;
+        }
+        
+        /* BOTÕES */
+        .btn {
+            display: inline-block;
+            padding: 0.9rem 1.8rem;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: none;
+            font-family: 'Montserrat', sans-serif;
+            text-align: center;
+            width: 100%;
+            max-width: 300px;
+            margin: 0.5rem auto;
+        }
+        
+        .btn-whatsapp {
+            background-color: #25D366;
+            color: white;
+        }
+        
+        .btn-whatsapp:hover, .btn-whatsapp:active {
+            background-color: #1da851;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .btn-primary {
+            background-color: var(--laranja-acolhimento);
+            color: white;
+        }
+        
+        .btn-primary:hover, .btn-primary:active {
+            background-color: #d35400;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .btn-secondary {
+            background-color: var(--azul-principal);
+            color: white;
+        }
+        
+        .btn-secondary:hover, .btn-secondary:active {
+            background-color: var(--azul-escuro);
+            transform: translateY(-2px);
+        }
+        
+        /* HEADER MOBILE-FIRST */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: var(--branco);
+            box-shadow: 0 2px 10px var(--sombra);
+            z-index: 1000;
+            padding: 0.8rem 0;
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 1.2rem;
+        }
+        
+        .logo {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 1.3rem;
+            color: var(--azul-principal);
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo span {
+            color: var(--verde-esperanca);
+            margin-left: 0.2rem;
+        }
+        
+        /* MENU MOBILE */
+        .mobile-menu-btn {
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--azul-escuro);
+            cursor: pointer;
+            padding: 0.3rem;
+            z-index: 1001;
+        }
+        
+        .nav-links {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            background-color: var(--branco);
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+            transform: translateX(100%);
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.4s ease;
+            z-index: 999;
+            list-style: none;
+            display: flex;
+        }
+        
+        .nav-links.active {
+            transform: translateX(0);
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        .nav-links li {
+            margin: 1.2rem 0;
+            width: 100%;
+            text-align: center;
+        }
+        
+        .nav-links a {
+            font-weight: 600;
+            font-size: 1.2rem;
+            color: var(--azul-escuro);
+            padding: 0.5rem 0;
+            display: block;
+            position: relative;
+            transition: color 0.3s ease;
+        }
+        
+        .nav-links a:hover, .nav-links a:active {
+            color: var(--verde-esperanca);
+        }
+        
+        .close-menu {
+            position: absolute;
+            top: 1.5rem;
+            right: 1.5rem;
+            background: none;
+            border: none;
+            font-size: 1.8rem;
+            color: var(--azul-escuro);
+            cursor: pointer;
+        }
+        
+        /* HERO SECTION */
+        .hero {
+            background: linear-gradient(rgba(42, 92, 139, 0.88), rgba(29, 63, 99, 0.92)), url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 7rem 0 3.5rem;
+            margin-top: 60px;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            min-height: calc(100vh - 60px);
+        }
+        
+        .hero h1 {
+            color: white;
+            font-size: 1.9rem;
+            margin-bottom: 1.2rem;
+            text-align: center;
+        }
+        
+        .hero p {
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            color: rgba(255, 255, 255, 0.95);
+            text-align: center;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.8rem;
+            width: 100%;
+            margin-top: 1.5rem;
+        }
+        
+        .hero-buttons .btn {
+            margin: 0.3rem 0;
+        }
+        
+        /* SOBRE SECTION */
+        .sobre {
+            background-color: var(--cinza-claro);
+        }
+        
+        .sobre-content {
+            width: 100%;
+        }
+        
+        .sobre p {
+            text-align: left;
+            margin-bottom: 1.5rem;
+        }
+        
+        .destaques {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        
+        .destaque-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            padding: 1.2rem;
+            background-color: var(--branco);
+            border-radius: 8px;
+            box-shadow: 0 4px 12px var(--sombra);
+        }
+        
+        .destaque-item i {
+            color: var(--verde-esperanca);
+            font-size: 1.5rem;
+            min-width: 40px;
+            padding-top: 0.2rem;
+        }
+        
+        .destaque-item h4 {
+            text-align: left;
+            margin-bottom: 0.5rem;
+        }
+        
+        .destaque-item p {
+            text-align: left;
+            margin-bottom: 0;
+            font-size: 0.95rem;
+        }
+        
+        .sobre-img {
+            margin-top: 2.5rem;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .sobre-img img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        /* TRATAMENTOS SECTION */
+        .tratamentos-container {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        
+        .tratamento-card {
+            background-color: var(--branco);
+            border-radius: 10px;
+            padding: 1.8rem;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-align: center;
+            border-top: 4px solid var(--azul-principal);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .tratamento-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+        }
+        
+        .tratamento-card i {
+            font-size: 2.3rem;
+            color: var(--azul-principal);
+            margin-bottom: 1.2rem;
+        }
+        
+        .tratamento-card h3 {
+            margin-bottom: 0.8rem;
+        }
+        
+        .tratamento-card p {
+            text-align: center;
+        }
+        
+        /* ESTRUTURA SECTION */
+        .estrutura {
+            background-color: var(--verde-claro);
+        }
+        
+        .estrutura p {
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+        
+        .estrutura-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+        
+        .estrutura-item {
+            background-color: var(--branco);
+            border-radius: 8px;
+            padding: 1.2rem 0.8rem;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .estrutura-item:hover {
+            transform: translateY(-3px);
+        }
+        
+        .estrutura-item i {
+            font-size: 1.8rem;
+            color: var(--verde-esperanca);
+            margin-bottom: 0.8rem;
+        }
+        
+        .estrutura-item h4 {
+            font-size: 0.95rem;
+            margin-bottom: 0;
+        }
+        
+        /* CONTATO SECTION */
+        .contato-container {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+        
+        .contato-info {
+            background-color: var(--azul-claro);
+            padding: 1.8rem;
+            border-radius: 10px;
+        }
+        
+        .contato-info h3 {
+            text-align: left;
+            margin-bottom: 1.5rem;
+        }
+        
+        .contato-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 1.5rem;
+        }
+        
+        .contato-item i {
+            color: var(--azul-principal);
+            font-size: 1.2rem;
+            margin-right: 1rem;
+            margin-top: 0.2rem;
+            min-width: 20px;
+        }
+        
+        .contato-item div {
+            flex: 1;
+        }
+        
+        .contato-item h4 {
+            text-align: left;
+            margin-bottom: 0.3rem;
+        }
+        
+        .contato-item p {
+            text-align: left;
+            margin-bottom: 0;
+            font-size: 0.95rem;
+        }
+        
+        .cta-final {
+            background: linear-gradient(to right, var(--azul-principal), var(--azul-escuro));
+            color: white;
+            text-align: center;
+            padding: 2.5rem 1.5rem;
+            border-radius: 10px;
+            margin-top: 1rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .cta-final h3 {
+            color: white;
+            margin-bottom: 1rem;
+        }
+        
+        .cta-final p {
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 1.5rem;
+        }
+        
+        /* FOOTER */
+        footer {
+            background-color: var(--azul-escuro);
+            color: rgba(255, 255, 255, 0.8);
+            padding: 2.5rem 0 1.5rem;
+        }
+        
+        .footer-container {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .footer-logo {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 1.6rem;
+            color: white;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+        
+        .footer-about p {
+            text-align: center;
+            color: rgba(255, 255, 255, 0.8);
+        }
+        
+        .footer-links h4 {
+            color: white;
+            margin-bottom: 1.2rem;
+            text-align: left;
+        }
+        
+        .footer-links ul {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 0.7rem;
+        }
+        
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.8);
+            transition: color 0.3s ease;
+            text-align: left;
+            display: block;
+        }
+        
+        .footer-links a:hover {
+            color: var(--laranja-acolhimento);
+            padding-left: 0.3rem;
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.85rem;
+            color: rgba(255, 255, 255, 0.6);
+        }
+        
+        .copyright p {
+            margin-bottom: 0.5rem;
+        }
+        
+        /* BOTÃO FLUTUANTE WHATSAPP */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 1.2rem;
+            right: 1.2rem;
+            width: 56px;
+            height: 56px;
+            background-color: #25D366;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.8rem;
+            box-shadow: 0 4px 12px rgba(37, 211, 102, 0.3);
+            z-index: 999;
+            transition: all 0.3s ease;
+        }
+        
+        .whatsapp-float:hover, .whatsapp-float:active {
+            background-color: #1da851;
+            transform: scale(1.1);
+        }
+        
+        /* MEDIA QUERIES PARA DISPOSITIVOS MAIORES */
+        @media (min-width: 576px) {
+            h1 {
+                font-size: 2.1rem;
+            }
+            
+            h2 {
+                font-size: 1.8rem;
+            }
+            
+            .container {
+                padding: 0 1.5rem;
+            }
+            
+            .btn {
+                width: auto;
+                padding: 0.9rem 2rem;
+            }
+            
+            .hero-buttons {
+                flex-direction: row;
+                justify-content: center;
+                flex-wrap: wrap;
+            }
+            
+            .hero-buttons .btn {
+                margin: 0.3rem 0.5rem;
+            }
+            
+            .estrutura-container {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            
+            .tratamentos-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        @media (min-width: 768px) {
+            html {
+                font-size: 17px;
+            }
+            
+            h1 {
+                font-size: 2.4rem;
+            }
+            
+            h2 {
+                font-size: 2rem;
+            }
+            
+            .container {
+                max-width: 720px;
+                padding: 0 2rem;
+            }
+            
+            section {
+                padding: 4rem 0;
+            }
+            
+            .hero {
+                padding: 8rem 0 4rem;
+            }
+            
+            .destaques {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .footer-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .footer-logo, .footer-about p {
+                text-align: left;
+            }
+            
+            .whatsapp-float {
+                width: 60px;
+                height: 60px;
+                font-size: 2rem;
+                bottom: 1.5rem;
+                right: 1.5rem;
+            }
+        }
+        
+        @media (min-width: 992px) {
+            .container {
+                max-width: 960px;
+            }
+            
+            .mobile-menu-btn {
+                display: none;
+            }
+            
+            .nav-links {
+                position: static;
+                height: auto;
+                width: auto;
+                background-color: transparent;
+                flex-direction: row;
+                padding: 0;
+                transform: none;
+                opacity: 1;
+                visibility: visible;
+                display: flex;
+            }
+            
+            .nav-links li {
+                margin: 0 0 0 1.8rem;
+                width: auto;
+            }
+            
+            .nav-links a {
+                font-size: 1rem;
+                font-weight: 500;
+                padding: 0.3rem 0;
+            }
+            
+            .nav-links a:after {
+                content: '';
+                position: absolute;
+                bottom: 0;
+                left: 0;
+                width: 0;
+                height: 2px;
+                background-color: var(--verde-esperanca);
+                transition: width 0.3s ease;
+            }
+            
+            .nav-links a:hover:after, .nav-links a:active:after {
+                width: 100%;
+            }
+            
+            .close-menu {
+                display: none;
+            }
+            
+            .sobre-content {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 3rem;
+                align-items: center;
+            }
+            
+            .sobre-img {
+                margin-top: 0;
+                order: 2;
+            }
+            
+            .sobre p {
+                text-align: left;
+            }
+            
+            .tratamentos-container {
+                grid-template-columns: repeat(4, 1fr);
+            }
+            
+            .estrutura-container {
+                grid-template-columns: repeat(6, 1fr);
+            }
+            
+            .contato-container {
+                grid-template-columns: 1fr 1fr;
+            }
+            
+            .footer-container {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+        
+        @media (min-width: 1200px) {
+            .container {
+                max-width: 1140px;
+            }
+            
+            .hero h1 {
+                font-size: 2.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="#inicio" class="logo">Novo<span>Amanhecer</span></a>
+            
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <ul class="nav-links">
+                <button class="close-menu">
+                    <i class="fas fa-times"></i>
+                </button>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#sobre">Sobre Nós</a></li>
+                <li><a href="#tratamentos">Tratamentos</a></li>
+                <li><a href="#estrutura">Estrutura</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="container">
+            <h1>A Jornada de Recuperação Começa Aqui</h1>
+            <p>Oferecemos apoio especializado, tratamento humanizado e um ambiente seguro para a superação da dependência química e alcoólica.</p>
+            
+            <div class="hero-buttons">
+                <a href="https://wa.me/5511987654321?text=Olá,%20vi%20o%20site%20do%20Centro%20Novo%20Amanhecer%20e%20gostaria%20de%20mais%20informações%20sobre%20o%20tratamento." class="btn btn-primary" target="_blank">
+                    <i class="fab fa-whatsapp"></i> Solicitar Avaliação
+                </a>
+                <a href="#sobre" class="btn btn-secondary">Conheça Nosso Centro</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre -->
+    <section class="sobre" id="sobre">
+        <div class="container">
+            <h2>Um Lugar para Renascer</h2>
+            
+            <div class="sobre-content">
+                <div class="sobre-texto">
+                    <p>Há mais de 15 anos, o Centro Novo Amanhecer dedica-se a restaurar vidas e famílias atingidas pela dependência química. Nossa abordagem integrada combina terapia, acompanhamento médico, atividades ressocializadoras e muito apoio humano, respeitando a individualidade de cada paciente em sua jornada.</p>
+                    
+                    <div class="destaques">
+                        <div class="destaque-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Atendimento 24h</h4>
+                                <p>Equipe disponível a qualquer momento para acolhimento e suporte.</p>
+                            </div>
+                        </div>
+                        <div class="destaque-item">
+                            <i class="fas fa-users"></i>
+                            <div>
+                                <h4>Equipe Multidisciplinar</h4>
+                                <p>Médicos, psicólogos, terapeutas e assistentes sociais especializados.</p>
+                            </div>
+                        </div>
+                        <div class="destaque-item">
+                            <i class="fas fa-hand-holding-heart"></i>
+                            <div>
+                                <h4>Internação Humanizada</h4>
+                                <p>Modalidades voluntária e involuntária, sempre conforme a legislação.</p>
+                            </div>
+                        </div>
+                        <div class="destaque-item">
+                            <i class="fas fa-home"></i>
+                            <div>
+                                <h4>Ambiente Familiar</h4>
+                                <p>Estrutura acolhedora que promove segurança e bem-estar.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="sobre-img">
+                    <img src="https://images.unsplash.com/photo-1586773860418-dc22f8b874bc?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Ambiente tranquilo do Centro Novo Amanhecer">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tratamentos -->
+    <section class="tratamentos" id="tratamentos">
+        <div class="container">
+            <h2>Caminhos para a Recuperação</h2>
+            
+            <div class="tratamentos-container">
+                <div class="tratamento-card">
+                    <i class="fas fa-user-md"></i>
+                    <h3>Desintoxicação Médica</h3>
+                    <p>Supervisão clínica 24h para a fase inicial de forma segura e monitorada.</p>
+                </div>
+                
+                <div class="tratamento-card">
+                    <i class="fas fa-brain"></i>
+                    <h3>Terapia Intensiva</h3>
+                    <p>Acompanhamento psicológico individual e em grupo para tratar as causas da dependência.</p>
+                </div>
+                
+                <div class="tratamento-card">
+                    <i class="fas fa-hands-helping"></i>
+                    <h3>Reinserção Social</h3>
+                    <p>Programa de preparação para o retorno à sociedade e ao mercado de trabalho.</p>
+                </div>
+                
+                <div class="tratamento-card">
+                    <i class="fas fa-heart"></i>
+                    <h3>Apoio Familiar</h3>
+                    <p>Orientação e grupos de suporte para as famílias, essenciais para a recuperação.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Estrutura -->
+    <section class="estrutura" id="estrutura">
+        <div class="container">
+            <h2>Ambiente Seguro e Confortável</h2>
+            <p>Nossa sede foi projetada para oferecer conforto e tranquilidade, essenciais para o processo de cura.</p>
+            
+            <div class="estrutura-container">
+                <div class="estrutura-item">
+                    <i class="fas fa-bed"></i>
+                    <h4>Quartos Individuais e Coletivos</h4>
+                </div>
+                
+                <div class="estrutura-item">
+                    <i class="fas fa-gamepad"></i>
+                    <h4>Áreas de Lazer</h4>
+                </div>
+                
+                <div class="estrutura-item">
+                    <i class="fas fa-running"></i>
+                    <h4>Atividades Físicas</h4>
+                </div>
+                
+                <div class="estrutura-item">
+                    <i class="fas fa-utensils"></i>
+                    <h4>Refeitório</h4>
+                </div>
+                
+                <div class="estrutura-item">
+                    <i class="fas fa-place-of-worship"></i>
+                    <h4>Capela</h4>
+                </div>
+                
+                <div class="estrutura-item">
+                    <i class="fas fa-clinic-medical"></i>
+                    <h4>Ambulatório</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section class="contato" id="contato">
+        <div class="container">
+            <h2>Entre em Contato. Estamos Aqui para Ajudar.</h2>
+            
+            <div class="contato-container">
+                <div class="contato-info">
+                    <h3>Informações de Contato</h3>
+                    
+                    <div class="contato-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Endereço</h4>
+                            <p>Av. da Esperança, 1234 - Jardim da Renovação<br>São Paulo, SP - CEP: 04578-900</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contato-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h4>Telefone</h4>
+                            <p>(11) 3456-7890</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contato-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>E-mail</h4>
+                            <p>contato@novoamanhecerrecupera.com.br</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contato-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Horário de Atendimento</h4>
+                            <p>24 horas por dia, 7 dias por semana</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cta-final">
+                    <h3>FALE DIRETAMENTE COM UM ESPECIALISTA AGORA</h3>
+                    <p>Nossa equipe está pronta para orientar você sobre os próximos passos de forma confidencial e humanizada.</p>
+                    <a href="https://wa.me/5511987654321?text=Olá,%20vi%20o%20site%20do%20Centro%20Novo%20Amanhecer%20e%20gostaria%20de%20mais%20informações%20sobre%20o%20tratamento." class="btn btn-whatsapp" target="_blank">
+                        <i class="fab fa-whatsapp"></i> WhatsApp: (11) 98765-4321
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-about">
+                    <div class="footer-logo">Novo<span>Amanhecer</span></div>
+                    <p>Centro de recuperação especializado no tratamento humanizado de dependência química e alcoolismo.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#inicio">Início</a></li>
+                        <li><a href="#sobre">Sobre Nós</a></li>
+                        <li><a href="#tratamentos">Tratamentos</a></li>
+                        <li><a href="#estrutura">Estrutura</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Tratamentos</h4>
+                    <ul>
+                        <li><a href="#tratamentos">Desintoxicação Médica</a></li>
+                        <li><a href="#tratamentos">Terapia Intensiva</a></li>
+                        <li><a href="#tratamentos">Reinserção Social</a></li>
+                        <li><a href="#tratamentos">Apoio Familiar</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Contato</h4>
+                    <ul>
+                        <li><a href="tel:+551134567890">(11) 3456-7890</a></li>
+                        <li><a href="https://wa.me/5511987654321" target="_blank">WhatsApp: (11) 98765-4321</a></li>
+                        <li><a href="mailto:contato@novoamanhecerrecupera.com.br">contato@novoamanhecerrecupera.com.br</a></li>
+                        <li>Av. da Esperança, 1234</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 Centro de Recuperação Novo Amanhecer. Todos os direitos reservados.</p>
+                <p>Atendimento confidencial. Nossa equipe está pronta para orientar você sobre os próximos passos.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão flutuante do WhatsApp -->
+    <a href="https://wa.me/5511987654321?text=Olá,%20vi%20o%20site%20do%20Centro%20Novo%20Amanhecer%20e%20gostaria%20de%20mais%20informações%20sobre%20o%20tratamento." class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        // Menu mobile toggle
+        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+        const closeMenuBtn = document.querySelector('.close-menu');
+        const navLinks = document.querySelector('.nav-links');
+        
+        function toggleMenu() {
+            navLinks.classList.toggle('active');
+            document.body.style.overflow = navLinks.classList.contains('active') ? 'hidden' : 'auto';
+        }
+        
+        mobileMenuBtn.addEventListener('click', toggleMenu);
+        closeMenuBtn.addEventListener('click', toggleMenu);
+        
+        // Fechar menu ao clicar em um link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            });
+        });
+        
+        // Fechar menu ao clicar fora
+        document.addEventListener('click', (e) => {
+            if (!navLinks.contains(e.target) && !mobileMenuBtn.contains(e.target)) {
+                navLinks.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            }
+        });
+        
+        // Smooth scroll para âncoras
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    // Fechar menu mobile se aberto
+                    navLinks.classList.remove('active');
+                    document.body.style.overflow = 'auto';
+                    
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 70,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Adicionar sombra ao header no scroll
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 20) {
+                header.style.boxShadow = '0 4px 15px rgba(0, 0, 0, 0.1)';
+            } else {
+                header.style.boxShadow = '0 2px 10px rgba(0, 0, 0, 0.08)';
+            }
+        });
+        
+        // Otimização para mobile: melhorar performance de toque
+        document.addEventListener('touchstart', function() {}, {passive: true});
+    </script>
+</body>
+</html>
